@@ -1,0 +1,103 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ConfTM banner">
+  <rect width="1200" height="320" rx="14" fill="#faf7f0"/>
+  <rect x="10" y="10" width="1180" height="300" rx="8" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="16" y="16" width="1168" height="288" rx="6" fill="none" stroke="#1e3a5f" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- wordmark -->
+  <text x="60" y="98" font-family="Georgia, 'Times New Roman', serif"
+        font-size="58" font-weight="700" letter-spacing="0.5">
+    <tspan fill="#1e3a5f">Conf</tspan><tspan fill="#9e2b25">TM</tspan>
+  </text>
+  <text x="63" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="14" fill="#6b6257" letter-spacing="3">CONFORMAL TSETLIN MACHINE</text>
+
+  <!-- the guarantee, typeset -->
+  <text x="63" y="178" font-family="Georgia, 'Times New Roman', serif"
+        font-size="26" font-style="italic" fill="#1e3a5f">P( y &#8712; &#264;&#945;(x) ) &#8805; 1 &#8722; &#945;</text>
+
+  <text x="63" y="216" font-family="Georgia, 'Times New Roman', serif"
+        font-size="20" font-style="italic" fill="#6b6257">Prediction sets that keep their promises.</text>
+
+  <!-- footer -->
+  <text x="60" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="12" fill="#8a7f70" letter-spacing="1.5">SPLIT &#183; MONDRIAN &#183; ADAPTIVE &#183; RECOURSE &#183; PURE NUMPY</text>
+
+  <!-- guarantee seal -->
+  <g transform="rotate(-8 468 232)">
+    <circle cx="468" cy="232" r="44" fill="none" stroke="#9e2b25" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="468" cy="232" r="36" fill="none" stroke="#9e2b25" stroke-width="2"/>
+    <text x="468" y="226" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="9" font-weight="700" fill="#9e2b25" letter-spacing="0.5">FINITE-SAMPLE</text>
+    <text x="468" y="242" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+          font-size="16" font-weight="700" font-style="italic" fill="#9e2b25">1 &#8722; &#945;</text>
+    <text x="468" y="256" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="9" font-weight="700" fill="#9e2b25" letter-spacing="0.5">GUARANTEE</text>
+  </g>
+
+  <!-- ===== coverage plot: empirical coverage vs alpha ===== -->
+  <text x="560" y="56" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="13" fill="#6b6257" letter-spacing="1">EMPIRICAL COVERAGE</text>
+
+  <!-- tolerance band around y = 1 - alpha -->
+  <path d="M 600 78 L 1100 198 L 1100 222 L 600 102 Z" fill="#1e3a5f" fill-opacity="0.07"/>
+  <!-- target diagonal -->
+  <line x1="600" y1="90" x2="1100" y2="210" stroke="#9e2b25" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="868" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic"
+        fill="#9e2b25" transform="rotate(13.5 868 128)">y = 1 &#8722; &#945;</text>
+
+  <!-- axes -->
+  <line x1="560" y1="66" x2="560" y2="240" stroke="#1e3a5f" stroke-width="2"/>
+  <line x1="560" y1="240" x2="1130" y2="240" stroke="#1e3a5f" stroke-width="2"/>
+  <g stroke="#1e3a5f" stroke-width="2">
+    <line x1="600" y1="240" x2="600" y2="246"/>
+    <line x1="750" y1="240" x2="750" y2="246"/>
+    <line x1="920" y1="240" x2="920" y2="246"/>
+    <line x1="1080" y1="240" x2="1080" y2="246"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b6257" text-anchor="middle">
+    <text x="600" y="262">.05</text>
+    <text x="750" y="262">.10</text>
+    <text x="920" y="262">.20</text>
+    <text x="1080" y="262">.30</text>
+    <text x="1124" y="262" font-style="italic">&#945;</text>
+  </g>
+
+  <!-- dots: split (navy), mondrian (teal), adaptive (terracotta) -->
+  <g fill="#1e3a5f">
+    <circle cx="594" cy="92" r="5"/>
+    <circle cx="744" cy="124" r="5"/>
+    <circle cx="914" cy="170" r="5"/>
+    <circle cx="1074" cy="212" r="5"/>
+  </g>
+  <g fill="#2a7f78">
+    <circle cx="606" cy="86" r="5"/>
+    <circle cx="756" cy="116" r="5"/>
+    <circle cx="926" cy="162" r="5"/>
+    <circle cx="1086" cy="204" r="5"/>
+  </g>
+  <g fill="#c2553a">
+    <circle cx="600" cy="96" r="5"/>
+    <circle cx="750" cy="120" r="5"/>
+    <circle cx="920" cy="166" r="5"/>
+    <circle cx="1080" cy="208" r="5"/>
+  </g>
+
+  <!-- legend -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b6257">
+    <circle cx="952" cy="52" r="5" fill="#1e3a5f"/><text x="962" y="57">split</text>
+    <circle cx="1010" cy="52" r="5" fill="#2a7f78"/><text x="1020" y="57">mondrian</text>
+    <circle cx="1096" cy="52" r="5" fill="#c2553a"/><text x="1106" y="57">adaptive</text>
+  </g>
+
+  <!-- prediction set chips -->
+  <text x="560" y="293" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic"
+        fill="#6b6257">sets grow only when unsure:</text>
+  <g font-family="Courier New, monospace" font-size="13.5">
+    <rect x="762" y="276" width="62" height="24" rx="12" fill="none" stroke="#2a7f78" stroke-width="2"/>
+    <text x="793" y="292" text-anchor="middle" fill="#1e3a5f">{low}</text>
+    <rect x="838" y="276" width="108" height="24" rx="12" fill="none" stroke="#c98a1e" stroke-width="2"/>
+    <text x="892" y="292" text-anchor="middle" fill="#1e3a5f">{low, med}</text>
+    <rect x="960" y="276" width="170" height="24" rx="12" fill="none" stroke="#9e2b25" stroke-width="2"/>
+    <text x="1045" y="292" text-anchor="middle" fill="#1e3a5f">{med, high, crit}</text>
+  </g>
+</svg>
